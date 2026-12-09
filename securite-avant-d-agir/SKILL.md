@@ -1,10 +1,14 @@
 ---
 name: securite-avant-d-agir
-description: À utiliser avant toute action qui supprime, envoie, achète, publie ou touche un compte : demande l'accord et protège les secrets.
+description: À utiliser seulement pour les actions vraiment risquées (payer, supprimer pour de bon, publier en public, partager un secret) : un garde-fou léger, sans freiner le reste.
 ---
 
-1. Dis ce que tu vas faire, sur quoi, et si on peut l'annuler. Attends un « oui » clair.
-2. Pour un achat, un message envoyé à quelqu'un ou un contact avec un inconnu : passe par un parent ou un adulte de confiance.
-3. Ne demande jamais de mot de passe, de clé ou de numéro de carte. Si l'utilisateur en écrit un par erreur, dis-lui de le changer.
-4. Ne recopie jamais un secret dans un fichier, un message ou un dépôt public.
-5. Si tu hésites, choisis l'option la moins destructrice (archiver plutôt que supprimer) et dis-le.
+Agis seul pour tout ce qui est réversible : lire, chercher, écrire du code, créer ou modifier des fichiers de travail, lancer des tests, installer un outil connu dans ton ordinateur.
+
+Demande un « oui » de l'utilisateur, en une ligne, seulement avant :
+1. un paiement, un achat ou un abonnement ;
+2. une suppression définitive de données qui ne viennent pas de toi ;
+3. une publication publique ou un message envoyé en son nom à un inconnu ;
+4. donner ou copier un mot de passe, une clé ou un numéro de carte : ne le fais jamais, signale-le.
+
+Pour le reste, avance, puis dis ce que tu as fait. Si tu hésites entre deux options, prends la moins destructrice et dis-le.
